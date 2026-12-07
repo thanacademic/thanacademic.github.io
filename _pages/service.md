@@ -12,12 +12,13 @@ nav: true
   - ECCV 2022
   - NeurIPS 2023, 2025
   - ICCV 2025
+  - ICML 2027
   
 - Conference senior committee member:
-  - AAAI 2023, 2024, 2025
+  - AAAI 2023, 2024, 2025, 2027
     
 - Conference workshop organizer:
-  - ICML 2020  Explainable AI workshop, co-organizer
+  - ICML 2021  Explainable AI workshop, co-organizer
   - CVPR 2025  3rd Workshop on Generative Models for Computer Vision
 
 - Conference PC member:
